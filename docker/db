@@ -1,0 +1,5 @@
+FROM library/mysql:8.0
+ENV MYSQL_ROOT_PASSWORD=secret
+ENV MYSQL_DATABASE=drones
+ENV MYSQL_USER=drones
+ENV MYSQL_PASSWORD=verygoodpass
